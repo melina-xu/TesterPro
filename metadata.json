@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Markets & Community",
+  "description": "A high-fidelity financial markets portal with interactive charts, live tickers, community trade ideas, and technical analysis tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
